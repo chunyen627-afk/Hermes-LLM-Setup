@@ -1,0 +1,17 @@
+{
+  "host": "127.0.0.1",
+  "port": 31238,
+  "model_name": "qwen4-35b-a3b-abliterated-ud-q5_k_xl",
+  "reasoning_effort": "low",
+  "drafting": "dflash2",
+  "arch": "qwen4exp",
+  "args": [
+    "--max-context",
+    "65536"
+  ],
+  "basalt": {
+    "python": "<BASALT_PYTHON_EXE>",
+    "runtime": "<BASALT_RUNTIME_DIRECTORY>",
+    "model": "<ABSOLUTE_MODEL_FILE>"
+  }
+}

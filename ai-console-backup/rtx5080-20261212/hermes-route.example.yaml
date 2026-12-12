@@ -1,0 +1,21 @@
+# 僅合併需要的欄位。若本機服務需要認證，請在本機設定。
+model:
+  provider: qwen4-local-5080
+  default: &model_id qwen4-35b-a3b-abliterated-ud-q5_k_xl
+  base_url: &api http://127.0.0.1:31238/v1
+  context_length: 65536
+  max_tokens: 8192
+providers:
+  qwen4-local-5080:
+    name: 本機 Qwen4 35B
+    base_url: *api
+    model: *model_id
+    context_length: 65536
+    discover_models: true
+agent:
+  reasoning_effort: low
+auxiliary:
+  vision:
+    provider: custom
+    model: *model_id
+    base_url: *api
